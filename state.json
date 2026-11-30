@@ -13,51 +13,33 @@
   "current_best": {
     "price": 1410,
     "origin": "JFK",
-    "depart": "2027-05-26",
-    "return": "2027-06-20",
+    "depart": "2027-05-25",
+    "return": "2027-06-21",
     "airlines": "Cathay Pacific",
     "route": "JFK > HKG > KTM",
     "stops": 1,
-    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDUtMjYoAmoFEgNKRktyBRIDS1RNGhwSCjIwMjctMDYtMjAoAmoFEgNLVE1yBRIDSkZLQgEBSAGYAQE=&hl=en-US&curr=USD"
+    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDUtMjUoAmoFEgNKRktyBRIDS1RNGhwSCjIwMjctMDYtMjEoAmoFEgNLVE1yBRIDSkZLQgEBSAGYAQE=&hl=en-US&curr=USD"
   },
   "top_pairs": [
     [
       "JFK",
-      "2027-05-26",
-      "2027-06-20"
+      "2027-05-25",
+      "2027-06-21"
     ],
     [
       "JFK",
-      "2027-05-28",
-      "2027-06-23"
+      "2027-05-23",
+      "2027-06-21"
     ],
     [
-      "EWR",
-      "2027-05-21",
+      "JFK",
+      "2027-05-20",
       "2027-06-15"
-    ],
-    [
-      "EWR",
-      "2027-05-30",
-      "2027-06-25"
-    ],
-    [
-      "EWR",
-      "2027-05-27",
-      "2027-06-24"
     ]
   ],
-  "failed_runs": 4,
+  "failed_runs": 0,
   "last_summary_date": "2026-11-29",
   "history": [
-    {
-      "time": "2026-11-24T23:31+00:00",
-      "mode": "quick",
-      "price": 1363,
-      "depart": "2027-05-20",
-      "return": "2027-06-14",
-      "origin": "JFK"
-    },
     {
       "time": "2026-11-24T23:46+00:00",
       "mode": "quick",
@@ -4049,6 +4031,14 @@
       "depart": "2027-05-21",
       "return": "2027-06-15",
       "origin": "EWR"
+    },
+    {
+      "time": "2026-11-30T13:40+00:00",
+      "mode": "full",
+      "price": 1410,
+      "depart": "2027-05-25",
+      "return": "2027-06-21",
+      "origin": "JFK"
     }
   ],
   "watch_pairs": []
