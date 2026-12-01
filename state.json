@@ -51,14 +51,6 @@
   "last_summary_date": "2026-12-01",
   "history": [
     {
-      "time": "2026-11-26T03:02+00:00",
-      "mode": "quick",
-      "price": 1363,
-      "depart": "2027-05-20",
-      "return": "2027-06-16",
-      "origin": "JFK"
-    },
-    {
       "time": "2026-11-26T03:16+00:00",
       "mode": "quick",
       "price": 1363,
@@ -4048,6 +4040,14 @@
       "price": 1333,
       "depart": "2027-05-20",
       "return": "2027-06-20",
+      "origin": "JFK"
+    },
+    {
+      "time": "2026-12-01T19:16+00:00",
+      "mode": "quick",
+      "price": 1268,
+      "depart": "2027-05-20",
+      "return": "2027-06-19",
       "origin": "JFK"
     }
   ],
