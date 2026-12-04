@@ -1,6 +1,6 @@
 {
   "best_ever": {
-    "price": 1205,
+    "price": 1204,
     "origin": "JFK",
     "depart": "2027-05-20",
     "return": "2027-06-20",
@@ -9,18 +9,23 @@
     "stops": 2,
     "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDUtMjAoAmoFEgNKRktyBRIDS1RNGhwSCjIwMjctMDYtMjAoAmoFEgNLVE1yBRIDSkZLQgEBSAGYAQE=&hl=en-US&curr=USD"
   },
-  "last_alerted_price": 1205,
+  "last_alerted_price": 1204,
   "current_best": {
-    "price": 1251,
+    "price": 1204,
     "origin": "JFK",
     "depart": "2027-05-20",
-    "return": "2027-06-19",
+    "return": "2027-06-20",
     "airlines": "Singapore Airlines",
     "route": "JFK > FRA > SIN > KTM",
     "stops": 2,
-    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDUtMjAoAmoFEgNKRktyBRIDS1RNGhwSCjIwMjctMDYtMTkoAmoFEgNLVE1yBRIDSkZLQgEBSAGYAQE=&hl=en-US&curr=USD"
+    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDUtMjAoAmoFEgNKRktyBRIDS1RNGhwSCjIwMjctMDYtMjAoAmoFEgNLVE1yBRIDSkZLQgEBSAGYAQE=&hl=en-US&curr=USD"
   },
   "top_pairs": [
+    [
+      "JFK",
+      "2027-05-20",
+      "2027-06-20"
+    ],
     [
       "JFK",
       "2027-05-20",
@@ -33,31 +38,18 @@
     ],
     [
       "JFK",
-      "2027-05-24",
+      "2027-05-20",
       "2027-06-21"
     ],
     [
       "JFK",
       "2027-05-24",
-      "2027-06-22"
-    ],
-    [
-      "JFK",
-      "2027-05-25",
-      "2027-06-19"
+      "2027-06-20"
     ]
   ],
   "failed_runs": 0,
   "last_summary_date": "2026-12-04",
   "history": [
-    {
-      "time": "2026-11-29T00:31+00:00",
-      "mode": "quick",
-      "price": 1410,
-      "depart": "2027-05-24",
-      "return": "2027-06-21",
-      "origin": "JFK"
-    },
     {
       "time": "2026-11-29T00:46+00:00",
       "mode": "quick",
@@ -4049,9 +4041,52 @@
       "depart": "2027-05-20",
       "return": "2027-06-14",
       "origin": "JFK"
+    },
+    {
+      "time": "2026-12-04T17:05+00:00",
+      "mode": "full",
+      "price": 1204,
+      "depart": "2027-05-20",
+      "return": "2027-06-20",
+      "origin": "JFK"
     }
   ],
   "watch_pairs": [
+    [
+      "JFK",
+      "2027-05-20",
+      "2027-06-21"
+    ],
+    [
+      "JFK",
+      "2027-05-24",
+      "2027-06-20"
+    ],
+    [
+      "JFK",
+      "2027-05-24",
+      "2027-06-21"
+    ],
+    [
+      "JFK",
+      "2027-05-24",
+      "2027-06-22"
+    ],
+    [
+      "JFK",
+      "2027-05-24",
+      "2027-06-23"
+    ],
+    [
+      "JFK",
+      "2027-05-25",
+      "2027-06-20"
+    ],
+    [
+      "JFK",
+      "2027-05-26",
+      "2027-06-20"
+    ],
     [
       "JFK",
       "2027-05-26",
@@ -4059,48 +4094,13 @@
     ],
     [
       "JFK",
-      "2027-05-23",
-      "2027-06-21"
+      "2027-05-26",
+      "2027-06-26"
     ],
     [
       "JFK",
-      "2027-05-30",
-      "2027-06-28"
-    ],
-    [
-      "JFK",
-      "2027-05-30",
-      "2027-06-29"
-    ],
-    [
-      "EWR",
-      "2027-05-20",
-      "2027-06-17"
-    ],
-    [
-      "EWR",
-      "2027-05-22",
-      "2027-06-21"
-    ],
-    [
-      "EWR",
-      "2027-05-24",
-      "2027-06-25"
-    ],
-    [
-      "JFK",
-      "2027-05-29",
-      "2027-06-30"
-    ],
-    [
-      "EWR",
-      "2027-05-28",
-      "2027-06-28"
-    ],
-    [
-      "EWR",
       "2027-05-21",
-      "2027-06-22"
+      "2027-06-19"
     ]
   ]
 }
