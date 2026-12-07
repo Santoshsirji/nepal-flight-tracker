@@ -46,14 +46,6 @@
   "last_summary_date": "2026-12-07",
   "history": [
     {
-      "time": "2026-12-01T23:01+00:00",
-      "mode": "quick",
-      "price": 1409,
-      "depart": "2027-05-24",
-      "return": "2027-06-20",
-      "origin": "JFK"
-    },
-    {
       "time": "2026-12-01T23:15+00:00",
       "mode": "quick",
       "price": 1409,
@@ -4044,6 +4036,14 @@
       "depart": "2027-05-24",
       "return": "2027-06-21",
       "origin": "JFK"
+    },
+    {
+      "time": "2026-12-07T15:15+00:00",
+      "mode": "quick",
+      "price": 1548,
+      "depart": "2027-05-25",
+      "return": "2027-06-23",
+      "origin": "EWR"
     }
   ],
   "watch_pairs": []
