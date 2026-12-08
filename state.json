@@ -11,53 +11,45 @@
   },
   "last_alerted_price": 1204,
   "current_best": {
-    "price": 1307,
+    "price": 1409,
     "origin": "JFK",
     "depart": "2027-05-20",
-    "return": "2027-06-20",
-    "airlines": "Singapore Airlines",
-    "route": "JFK > FRA > SIN > KTM",
-    "stops": 2,
-    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDUtMjAoAmoFEgNKRktyBRIDS1RNGhwSCjIwMjctMDYtMjAoAmoFEgNLVE1yBRIDSkZLQgEBSAGYAQE=&hl=en-US&curr=USD"
+    "return": "2027-06-21",
+    "airlines": "Cathay Pacific",
+    "route": "JFK > HKG > KTM",
+    "stops": 1,
+    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDUtMjAoAmoFEgNKRktyBRIDS1RNGhwSCjIwMjctMDYtMjEoAmoFEgNLVE1yBRIDSkZLQgEBSAGYAQE=&hl=en-US&curr=USD"
   },
   "top_pairs": [
     [
       "JFK",
       "2027-05-20",
-      "2027-06-20"
-    ],
-    [
-      "JFK",
-      "2027-05-20",
-      "2027-06-14"
-    ],
-    [
-      "JFK",
-      "2027-05-20",
-      "2027-06-16"
+      "2027-06-21"
     ],
     [
       "JFK",
       "2027-05-24",
+      "2027-06-23"
+    ],
+    [
+      "JFK",
+      "2027-05-25",
       "2027-06-19"
     ],
     [
       "JFK",
-      "2027-05-24",
+      "2027-05-25",
+      "2027-06-26"
+    ],
+    [
+      "JFK",
+      "2027-05-26",
       "2027-06-22"
     ]
   ],
-  "failed_runs": 1,
+  "failed_runs": 0,
   "last_summary_date": "2026-12-07",
   "history": [
-    {
-      "time": "2026-12-02T14:17+00:00",
-      "mode": "quick",
-      "price": 1251,
-      "depart": "2027-05-20",
-      "return": "2027-06-19",
-      "origin": "JFK"
-    },
     {
       "time": "2026-12-02T14:31+00:00",
       "mode": "quick",
@@ -4049,58 +4041,15 @@
       "depart": "2027-05-20",
       "return": "2027-06-14",
       "origin": "JFK"
+    },
+    {
+      "time": "2026-12-08T06:41+00:00",
+      "mode": "full",
+      "price": 1409,
+      "depart": "2027-05-20",
+      "return": "2027-06-21",
+      "origin": "JFK"
     }
   ],
-  "watch_pairs": [
-    [
-      "JFK",
-      "2027-05-24",
-      "2027-06-22"
-    ],
-    [
-      "JFK",
-      "2027-05-24",
-      "2027-06-23"
-    ],
-    [
-      "JFK",
-      "2027-05-25",
-      "2027-06-19"
-    ],
-    [
-      "JFK",
-      "2027-05-25",
-      "2027-06-20"
-    ],
-    [
-      "JFK",
-      "2027-05-25",
-      "2027-06-21"
-    ],
-    [
-      "JFK",
-      "2027-05-25",
-      "2027-06-22"
-    ],
-    [
-      "JFK",
-      "2027-05-25",
-      "2027-06-23"
-    ],
-    [
-      "JFK",
-      "2027-05-25",
-      "2027-06-26"
-    ],
-    [
-      "JFK",
-      "2027-05-26",
-      "2027-06-20"
-    ],
-    [
-      "JFK",
-      "2027-05-26",
-      "2027-06-21"
-    ]
-  ]
+  "watch_pairs": []
 }
