@@ -11,33 +11,45 @@
   },
   "last_alerted_price": 1204,
   "current_best": {
-    "price": 2059,
-    "origin": "EWR",
-    "depart": "2027-05-21",
-    "return": "2027-06-19",
-    "airlines": "Air Canada, Emirates, flydubai",
-    "route": "EWR > YYZ > DXB > KTM",
-    "stops": 2,
-    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDUtMjEoAmoFEgNFV1JyBRIDS1RNGhwSCjIwMjctMDYtMTkoAmoFEgNLVE1yBRIDRVdSQgEBSAGYAQE=&hl=en-US&curr=USD"
+    "price": 1410,
+    "origin": "JFK",
+    "depart": "2027-05-24",
+    "return": "2027-06-20",
+    "airlines": "Cathay Pacific",
+    "route": "JFK > HKG > KTM",
+    "stops": 1,
+    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDUtMjQoAmoFEgNKRktyBRIDS1RNGhwSCjIwMjctMDYtMjAoAmoFEgNLVE1yBRIDSkZLQgEBSAGYAQE=&hl=en-US&curr=USD"
   },
   "top_pairs": [
     [
-      "EWR",
+      "JFK",
+      "2027-05-24",
+      "2027-06-20"
+    ],
+    [
+      "JFK",
+      "2027-05-25",
+      "2027-06-26"
+    ],
+    [
+      "JFK",
       "2027-05-21",
-      "2027-06-19"
+      "2027-06-16"
+    ],
+    [
+      "JFK",
+      "2027-05-29",
+      "2027-06-23"
+    ],
+    [
+      "JFK",
+      "2027-05-29",
+      "2027-06-30"
     ]
   ],
-  "failed_runs": 5,
+  "failed_runs": 0,
   "last_summary_date": "2026-12-08",
   "history": [
-    {
-      "time": "2026-12-03T17:09+00:00",
-      "mode": "full",
-      "price": 1268,
-      "depart": "2027-05-20",
-      "return": "2027-06-19",
-      "origin": "JFK"
-    },
     {
       "time": "2026-12-03T17:11+00:00",
       "mode": "quick",
@@ -4029,7 +4041,41 @@
       "depart": "2027-05-21",
       "return": "2027-06-19",
       "origin": "EWR"
+    },
+    {
+      "time": "2026-12-09T13:07+00:00",
+      "mode": "full",
+      "price": 1410,
+      "depart": "2027-05-24",
+      "return": "2027-06-20",
+      "origin": "JFK"
     }
   ],
-  "watch_pairs": []
+  "watch_pairs": [
+    [
+      "JFK",
+      "2027-05-29",
+      "2027-06-23"
+    ],
+    [
+      "JFK",
+      "2027-05-28",
+      "2027-06-26"
+    ],
+    [
+      "JFK",
+      "2027-05-28",
+      "2027-06-29"
+    ],
+    [
+      "JFK",
+      "2027-05-27",
+      "2027-06-27"
+    ],
+    [
+      "JFK",
+      "2027-05-28",
+      "2027-06-27"
+    ]
+  ]
 }
