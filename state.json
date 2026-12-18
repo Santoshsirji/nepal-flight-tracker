@@ -47,17 +47,9 @@
       "2027-06-15"
     ]
   ],
-  "failed_runs": 1,
+  "failed_runs": 0,
   "last_summary_date": "2026-12-18",
   "history": [
-    {
-      "time": "2026-12-11T14:17+00:00",
-      "mode": "quick",
-      "price": 1410,
-      "depart": "2027-05-20",
-      "return": "2027-06-21",
-      "origin": "JFK"
-    },
     {
       "time": "2026-12-11T15:10+00:00",
       "mode": "full",
@@ -4048,6 +4040,14 @@
       "price": 1411,
       "depart": "2027-05-20",
       "return": "2027-06-16",
+      "origin": "JFK"
+    },
+    {
+      "time": "2026-12-18T15:06+00:00",
+      "mode": "quick",
+      "price": 1517,
+      "depart": "2027-05-21",
+      "return": "2027-06-18",
       "origin": "JFK"
     }
   ],
