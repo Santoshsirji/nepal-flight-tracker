@@ -11,53 +11,45 @@
   },
   "last_alerted_price": 1204,
   "current_best": {
-    "price": 1371,
+    "price": 1443,
     "origin": "EWR",
-    "depart": "2027-05-24",
-    "return": "2027-06-23",
+    "depart": "2027-05-22",
+    "return": "2027-06-21",
     "airlines": "Emirates, flydubai",
     "route": "EWR > ATH > DXB > KTM",
     "stops": 2,
-    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDUtMjQoAmoFEgNFV1JyBRIDS1RNGhwSCjIwMjctMDYtMjMoAmoFEgNLVE1yBRIDRVdSQgEBSAGYAQE=&hl=en-US&curr=USD"
+    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDUtMjIoAmoFEgNFV1JyBRIDS1RNGhwSCjIwMjctMDYtMjEoAmoFEgNLVE1yBRIDRVdSQgEBSAGYAQE=&hl=en-US&curr=USD"
   },
   "top_pairs": [
     [
       "EWR",
-      "2027-05-24",
-      "2027-06-23"
+      "2027-05-22",
+      "2027-06-21"
+    ],
+    [
+      "JFK",
+      "2027-05-21",
+      "2027-06-20"
     ],
     [
       "JFK",
       "2027-05-22",
-      "2027-06-18"
+      "2027-06-16"
     ],
     [
-      "EWR",
+      "JFK",
       "2027-05-22",
-      "2027-06-18"
+      "2027-06-23"
     ],
     [
-      "EWR",
-      "2027-05-24",
-      "2027-06-25"
-    ],
-    [
-      "EWR",
+      "JFK",
       "2027-05-21",
-      "2027-06-22"
+      "2027-06-19"
     ]
   ],
-  "failed_runs": 3,
+  "failed_runs": 0,
   "last_summary_date": "2026-12-18",
   "history": [
-    {
-      "time": "2026-12-11T19:17+00:00",
-      "mode": "quick",
-      "price": 1268,
-      "depart": "2027-05-20",
-      "return": "2027-06-20",
-      "origin": "JFK"
-    },
     {
       "time": "2026-12-11T19:32+00:00",
       "mode": "quick",
@@ -4049,33 +4041,61 @@
       "depart": "2027-05-22",
       "return": "2027-06-18",
       "origin": "JFK"
+    },
+    {
+      "time": "2026-12-19T09:18+00:00",
+      "mode": "full",
+      "price": 1443,
+      "depart": "2027-05-22",
+      "return": "2027-06-21",
+      "origin": "EWR"
     }
   ],
   "watch_pairs": [
     [
-      "EWR",
-      "2027-05-24",
+      "JFK",
+      "2027-05-22",
+      "2027-06-16"
+    ],
+    [
+      "JFK",
+      "2027-05-22",
       "2027-06-23"
     ],
     [
       "JFK",
       "2027-05-22",
-      "2027-06-18"
+      "2027-06-17"
     ],
     [
       "EWR",
-      "2027-05-22",
-      "2027-06-18"
+      "2027-05-23",
+      "2027-06-20"
+    ],
+    [
+      "EWR",
+      "2027-05-29",
+      "2027-06-23"
+    ],
+    [
+      "EWR",
+      "2027-05-29",
+      "2027-06-28"
     ],
     [
       "EWR",
       "2027-05-24",
-      "2027-06-25"
+      "2027-06-19"
+    ],
+    [
+      "EWR",
+      "2027-05-30",
+      "2027-06-24"
     ],
     [
       "EWR",
       "2027-05-21",
-      "2027-06-22"
+      "2027-06-19"
     ]
   ]
 }
