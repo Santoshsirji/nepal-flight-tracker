@@ -27,17 +27,9 @@
       "2027-06-19"
     ]
   ],
-  "failed_runs": 4,
+  "failed_runs": 0,
   "last_summary_date": "2026-12-20",
   "history": [
-    {
-      "time": "2026-12-12T04:15+00:00",
-      "mode": "quick",
-      "price": 1622,
-      "depart": "2027-05-30",
-      "return": "2027-06-27",
-      "origin": "EWR"
-    },
     {
       "time": "2026-12-12T04:31+00:00",
       "mode": "quick",
@@ -4024,6 +4016,14 @@
     },
     {
       "time": "2026-12-20T14:31+00:00",
+      "mode": "quick",
+      "price": 1888,
+      "depart": "2027-05-23",
+      "return": "2027-06-19",
+      "origin": "EWR"
+    },
+    {
+      "time": "2026-12-20T15:46+00:00",
       "mode": "quick",
       "price": 1888,
       "depart": "2027-05-23",
