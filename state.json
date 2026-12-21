@@ -14,11 +14,11 @@
     "price": 1393,
     "origin": "EWR",
     "depart": "2027-05-23",
-    "return": "2027-06-17",
+    "return": "2027-06-24",
     "airlines": "Emirates, flydubai",
     "route": "EWR > ATH > DXB > KTM",
     "stops": 2,
-    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDUtMjMoAmoFEgNFV1JyBRIDS1RNGhwSCjIwMjctMDYtMTcoAmoFEgNLVE1yBRIDRVdSQgEBSAGYAQE=&hl=en-US&curr=USD"
+    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDUtMjMoAmoFEgNFV1JyBRIDS1RNGhwSCjIwMjctMDYtMjQoAmoFEgNLVE1yBRIDRVdSQgEBSAGYAQE=&hl=en-US&curr=USD"
   },
   "top_pairs": [
     [
@@ -47,17 +47,9 @@
       "2027-06-22"
     ]
   ],
-  "failed_runs": 2,
+  "failed_runs": 0,
   "last_summary_date": "2026-12-20",
   "history": [
-    {
-      "time": "2026-12-12T07:33+00:00",
-      "mode": "quick",
-      "price": 1268,
-      "depart": "2027-05-20",
-      "return": "2027-06-19",
-      "origin": "JFK"
-    },
     {
       "time": "2026-12-12T07:48+00:00",
       "mode": "quick",
@@ -4048,6 +4040,14 @@
       "price": 1393,
       "depart": "2027-05-23",
       "return": "2027-06-17",
+      "origin": "EWR"
+    },
+    {
+      "time": "2026-12-21T04:03+00:00",
+      "mode": "quick",
+      "price": 1393,
+      "depart": "2027-05-23",
+      "return": "2027-06-24",
       "origin": "EWR"
     }
   ],
