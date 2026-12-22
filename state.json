@@ -11,7 +11,7 @@
   },
   "last_alerted_price": 1204,
   "current_best": {
-    "price": 1461,
+    "price": 1414,
     "origin": "JFK",
     "depart": "2027-05-23",
     "return": "2027-06-22",
@@ -47,17 +47,9 @@
       "2027-06-23"
     ]
   ],
-  "failed_runs": 3,
+  "failed_runs": 0,
   "last_summary_date": "2026-12-21",
   "history": [
-    {
-      "time": "2026-12-12T16:19+00:00",
-      "mode": "quick",
-      "price": 1410,
-      "depart": "2027-05-20",
-      "return": "2027-06-14",
-      "origin": "JFK"
-    },
     {
       "time": "2026-12-12T17:11+00:00",
       "mode": "full",
@@ -4048,6 +4040,14 @@
       "price": 1472,
       "depart": "2027-05-25",
       "return": "2027-06-25",
+      "origin": "JFK"
+    },
+    {
+      "time": "2026-12-22T03:36+00:00",
+      "mode": "quick",
+      "price": 1414,
+      "depart": "2027-05-23",
+      "return": "2027-06-22",
       "origin": "JFK"
     }
   ],
