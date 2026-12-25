@@ -11,53 +11,40 @@
   },
   "last_alerted_price": 1204,
   "current_best": {
-    "price": 1411,
+    "price": 1414,
     "origin": "JFK",
-    "depart": "2027-05-25",
-    "return": "2027-06-22",
+    "depart": "2027-05-22",
+    "return": "2027-06-19",
     "airlines": "Cathay Pacific",
     "route": "JFK > HKG > KTM",
     "stops": 1,
-    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDUtMjUoAmoFEgNKRktyBRIDS1RNGhwSCjIwMjctMDYtMjIoAmoFEgNLVE1yBRIDSkZLQgEBSAGYAQE=&hl=en-US&curr=USD"
+    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDUtMjIoAmoFEgNKRktyBRIDS1RNGhwSCjIwMjctMDYtMTkoAmoFEgNLVE1yBRIDSkZLQgEBSAGYAQE=&hl=en-US&curr=USD"
   },
   "top_pairs": [
     [
       "JFK",
-      "2027-05-24",
-      "2027-06-23"
+      "2027-05-22",
+      "2027-06-19"
     ],
     [
       "JFK",
-      "2027-05-25",
-      "2027-06-20"
-    ],
-    [
-      "JFK",
-      "2027-05-25",
+      "2027-05-22",
       "2027-06-22"
     ],
     [
       "JFK",
-      "2027-05-25",
-      "2027-06-23"
+      "2027-05-28",
+      "2027-06-22"
     ],
     [
       "JFK",
-      "2027-05-26",
-      "2027-06-20"
+      "2027-05-27",
+      "2027-06-22"
     ]
   ],
   "failed_runs": 0,
   "last_summary_date": "2026-12-24",
   "history": [
-    {
-      "time": "2026-12-13T14:02+00:00",
-      "mode": "quick",
-      "price": 1410,
-      "depart": "2027-05-24",
-      "return": "2027-06-19",
-      "origin": "JFK"
-    },
     {
       "time": "2026-12-13T14:45+00:00",
       "mode": "full",
@@ -4049,53 +4036,36 @@
       "depart": "2027-05-25",
       "return": "2027-06-22",
       "origin": "JFK"
+    },
+    {
+      "time": "2026-12-25T13:33+00:00",
+      "mode": "full",
+      "price": 1414,
+      "depart": "2027-05-22",
+      "return": "2027-06-19",
+      "origin": "JFK"
     }
   ],
   "watch_pairs": [
     [
       "JFK",
-      "2027-05-24",
-      "2027-06-23"
+      "2027-05-22",
+      "2027-06-19"
     ],
     [
       "JFK",
-      "2027-05-26",
-      "2027-06-20"
-    ],
-    [
-      "JFK",
-      "2027-05-26",
+      "2027-05-22",
       "2027-06-22"
     ],
     [
       "JFK",
-      "2027-05-26",
-      "2027-06-23"
-    ],
-    [
-      "JFK",
-      "2027-05-25",
-      "2027-06-26"
-    ],
-    [
-      "JFK",
-      "2027-05-24",
-      "2027-06-24"
-    ],
-    [
-      "JFK",
-      "2027-05-24",
-      "2027-06-25"
-    ],
-    [
-      "JFK",
-      "2027-05-26",
-      "2027-06-25"
+      "2027-05-28",
+      "2027-06-22"
     ],
     [
       "JFK",
       "2027-05-27",
-      "2027-06-26"
+      "2027-06-22"
     ]
   ]
 }
