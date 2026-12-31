@@ -11,33 +11,45 @@
   },
   "last_alerted_price": 1204,
   "current_best": {
-    "price": 1406,
+    "price": 1356,
     "origin": "JFK",
-    "depart": "2027-05-30",
-    "return": "2027-06-29",
+    "depart": "2027-05-25",
+    "return": "2027-06-21",
     "airlines": "Cathay Pacific",
     "route": "JFK > HKG > KTM",
     "stops": 1,
-    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDUtMzAoAmoFEgNKRktyBRIDS1RNGhwSCjIwMjctMDYtMjkoAmoFEgNLVE1yBRIDSkZLQgEBSAGYAQE=&hl=en-US&curr=USD"
+    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDUtMjUoAmoFEgNKRktyBRIDS1RNGhwSCjIwMjctMDYtMjEoAmoFEgNLVE1yBRIDSkZLQgEBSAGYAQE=&hl=en-US&curr=USD"
   },
   "top_pairs": [
     [
       "JFK",
-      "2027-05-30",
-      "2027-06-29"
+      "2027-05-25",
+      "2027-06-21"
+    ],
+    [
+      "JFK",
+      "2027-05-25",
+      "2027-06-23"
+    ],
+    [
+      "JFK",
+      "2027-05-25",
+      "2027-06-26"
+    ],
+    [
+      "JFK",
+      "2027-05-25",
+      "2027-06-24"
+    ],
+    [
+      "JFK",
+      "2027-05-26",
+      "2027-06-24"
     ]
   ],
-  "failed_runs": 13,
-  "last_summary_date": "2026-12-30",
+  "failed_runs": 0,
+  "last_summary_date": "2026-12-31",
   "history": [
-    {
-      "time": "2026-12-14T15:26+00:00",
-      "mode": "full",
-      "price": 1410,
-      "depart": "2027-05-24",
-      "return": "2027-06-20",
-      "origin": "JFK"
-    },
     {
       "time": "2026-12-14T15:29+00:00",
       "mode": "quick",
@@ -4029,13 +4041,31 @@
       "depart": "2027-05-30",
       "return": "2027-06-29",
       "origin": "JFK"
+    },
+    {
+      "time": "2026-12-31T17:47+00:00",
+      "mode": "full",
+      "price": 1356,
+      "depart": "2027-05-25",
+      "return": "2027-06-21",
+      "origin": "JFK"
     }
   ],
   "watch_pairs": [
     [
       "JFK",
-      "2027-05-30",
-      "2027-06-29"
+      "2027-05-26",
+      "2027-06-24"
+    ],
+    [
+      "EWR",
+      "2027-05-26",
+      "2027-06-23"
+    ],
+    [
+      "EWR",
+      "2027-05-25",
+      "2027-06-23"
     ]
   ]
 }
