@@ -11,33 +11,25 @@
   },
   "last_alerted_price": 1204,
   "current_best": {
-    "price": 1278,
-    "origin": "JFK",
-    "depart": "2027-05-20",
-    "return": "2027-06-20",
-    "airlines": "Cathay Pacific",
-    "route": "JFK > HKG > KTM",
-    "stops": 1,
-    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDUtMjAoAmoFEgNKRktyBRIDS1RNGhwSCjIwMjctMDYtMjAoAmoFEgNLVE1yBRIDSkZLQgEBSAGYAQE=&hl=en-US&curr=USD"
+    "price": 1876,
+    "origin": "EWR",
+    "depart": "2027-05-24",
+    "return": "2027-06-25",
+    "airlines": "Emirates, flydubai",
+    "route": "EWR > ATH > DXB > KTM",
+    "stops": 2,
+    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDUtMjQoAmoFEgNFV1JyBRIDS1RNGhwSCjIwMjctMDYtMjUoAmoFEgNLVE1yBRIDRVdSQgEBSAGYAQE=&hl=en-US&curr=USD"
   },
   "top_pairs": [
     [
-      "JFK",
-      "2027-05-20",
-      "2027-06-20"
+      "EWR",
+      "2027-05-24",
+      "2027-06-25"
     ]
   ],
-  "failed_runs": 14,
-  "last_summary_date": "2026-12-31",
+  "failed_runs": 0,
+  "last_summary_date": "2027-01-01",
   "history": [
-    {
-      "time": "2026-12-14T19:32+00:00",
-      "mode": "quick",
-      "price": 1268,
-      "depart": "2027-05-20",
-      "return": "2027-06-19",
-      "origin": "JFK"
-    },
     {
       "time": "2026-12-14T19:48+00:00",
       "mode": "quick",
@@ -4029,13 +4021,15 @@
       "depart": "2027-05-20",
       "return": "2027-06-20",
       "origin": "JFK"
+    },
+    {
+      "time": "2027-01-01T16:52+00:00",
+      "mode": "full",
+      "price": 1876,
+      "depart": "2027-05-24",
+      "return": "2027-06-25",
+      "origin": "EWR"
     }
   ],
-  "watch_pairs": [
-    [
-      "JFK",
-      "2027-05-20",
-      "2027-06-20"
-    ]
-  ]
+  "watch_pairs": []
 }
