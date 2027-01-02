@@ -11,48 +11,45 @@
   },
   "last_alerted_price": 1204,
   "current_best": {
-    "price": 1714,
-    "origin": "EWR",
-    "depart": "2027-05-30",
-    "return": "2027-06-24",
-    "airlines": "Emirates, flydubai",
-    "route": "EWR > ATH > DXB > KTM",
-    "stops": 2,
-    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDUtMzAoAmoFEgNFV1JyBRIDS1RNGhwSCjIwMjctMDYtMjQoAmoFEgNLVE1yBRIDRVdSQgEBSAGYAQE=&hl=en-US&curr=USD"
+    "price": 1278,
+    "origin": "JFK",
+    "depart": "2027-05-20",
+    "return": "2027-06-21",
+    "airlines": "Cathay Pacific",
+    "route": "JFK > HKG > KTM",
+    "stops": 1,
+    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDUtMjAoAmoFEgNKRktyBRIDS1RNGhwSCjIwMjctMDYtMjEoAmoFEgNLVE1yBRIDSkZLQgEBSAGYAQE=&hl=en-US&curr=USD"
   },
   "top_pairs": [
     [
-      "EWR",
-      "2027-05-30",
-      "2027-06-24"
+      "JFK",
+      "2027-05-20",
+      "2027-06-21"
     ],
     [
-      "EWR",
-      "2027-05-29",
-      "2027-06-25"
+      "JFK",
+      "2027-05-24",
+      "2027-06-19"
     ],
     [
-      "EWR",
-      "2027-05-30",
-      "2027-06-27"
+      "JFK",
+      "2027-05-24",
+      "2027-06-20"
     ],
     [
-      "EWR",
-      "2027-05-29",
-      "2027-06-26"
+      "JFK",
+      "2027-05-24",
+      "2027-06-22"
+    ],
+    [
+      "JFK",
+      "2027-05-24",
+      "2027-06-23"
     ]
   ],
-  "failed_runs": 11,
+  "failed_runs": 0,
   "last_summary_date": "2027-01-01",
   "history": [
-    {
-      "time": "2026-12-14T20:32+00:00",
-      "mode": "quick",
-      "price": 1410,
-      "depart": "2027-05-20",
-      "return": "2027-06-21",
-      "origin": "JFK"
-    },
     {
       "time": "2026-12-14T20:48+00:00",
       "mode": "quick",
@@ -4044,23 +4041,66 @@
       "depart": "2027-05-30",
       "return": "2027-06-27",
       "origin": "EWR"
+    },
+    {
+      "time": "2027-01-02T06:55+00:00",
+      "mode": "full",
+      "price": 1278,
+      "depart": "2027-05-20",
+      "return": "2027-06-21",
+      "origin": "JFK"
     }
   ],
   "watch_pairs": [
     [
-      "EWR",
-      "2027-05-30",
-      "2027-06-24"
+      "JFK",
+      "2027-05-20",
+      "2027-06-21"
     ],
     [
-      "EWR",
-      "2027-05-29",
-      "2027-06-25"
+      "JFK",
+      "2027-05-24",
+      "2027-06-19"
     ],
     [
-      "EWR",
-      "2027-05-30",
-      "2027-06-27"
+      "JFK",
+      "2027-05-24",
+      "2027-06-20"
+    ],
+    [
+      "JFK",
+      "2027-05-24",
+      "2027-06-22"
+    ],
+    [
+      "JFK",
+      "2027-05-24",
+      "2027-06-23"
+    ],
+    [
+      "JFK",
+      "2027-05-21",
+      "2027-06-16"
+    ],
+    [
+      "JFK",
+      "2027-05-21",
+      "2027-06-20"
+    ],
+    [
+      "JFK",
+      "2027-05-21",
+      "2027-06-21"
+    ],
+    [
+      "JFK",
+      "2027-05-21",
+      "2027-06-22"
+    ],
+    [
+      "JFK",
+      "2027-05-22",
+      "2027-06-16"
     ]
   ]
 }
